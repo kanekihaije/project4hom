@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+.pp1{
+    font-size: 30px;
+    color: gainsboro;
+    border: 5px solid gainsboro;
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+
+    width: 65px;
+    margin: 60px auto;
+    display: flex;
+height: 65px;    
+text-align: center;
+align-items: center;
+justify-content: center;
+}
+.pp2{
+    font-size: 10px;
+    color: gray;
+    margin: -50px auto;
+    text-align: center;
+}
+.xd{
+    display: flex;
+
+}
+.ulxd{
+    display: flex;
+    list-style: none;
+    margin: 80px auto;
+    gap: 20px;
+    color: gray;
+}
+.img1{
+    display: flex;
+    text-align: center;
+    margin: 0 auto;
+    align-items: center;
+    justify-content: center;
+    width: 1100px;
+    
+}
+.aloxd{
+    color: gray;
+}
+.xdxd{
+    
+    width: 730px;
+    height: 450px;
+    border: 2px solid gainsboro;
+    margin-left: 230px;
+    margin-top: 20px;
+ background: gainsboro;
+ 
+}
+.hh1{
+
+font-size: 20px;
+color: #4581b7;
+display: flex;
+margin-left: 50px;
+margin-top: 40px;
+width: 100%;
+
+}
+.p1{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 169%;
+    color: #808080;
+    margin: 20px auto;
+    display: flex;
+    text-align: justify;
+    width: 600px;
+}
+.xda{
+    background: gainsboro;
+    border: 2px solid gainsboro;
+    width: 350px;
+height: 450px;
+margin-left: 970px;
+margin-top: -450px;
+}
+.hh2{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 20px;
+text-align: center;
+color: #4581b7;
+margin-top: 35px;
+margin-left: -100px;
+}
+.pp3{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 169%;
+color: #808080;
+width: 250px;
+margin-top: 20px;
+margin-left: 50px;
+}
+.pp4{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 169%;
+color: #808080;
+margin-top: 40px;
+margin-left: 45px;
+}
+.pp5{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-height: 169%;
+color: #808080;
+margin-top: 80px;
+margin-left: 45px;
+}
+.xdahah{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+color: #808080;
+display: flex;
+
+margin-top: -90px;
+margin-left: 790px;
+}
+.xdhate{
+    font-family: var(--font-family);
+font-weight: 700;
+font-size: 25px;
+color: #808080;
+margin-left: 830px;
+margin-top: 20px;
+}
+.fot1{
+    width: 1090px;
+height: 150px;
+background: gainsboro;
+border: 2px solid gainsboro;
+margin-top: 40px;
+margin-left: 220px;
+}
+.ag1{
+    width: 254px;
+height: 120px;
+margin-top: 15px ;
+margin-left: 30px;
+display: flex;
+}
